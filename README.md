@@ -383,7 +383,7 @@ It acts as an accelerator for the IQRA multi-agent system, bypassing the Node.js
 
 ## 📊 Live Ecosystem Dashboard
 
-_Last updated: 2026-11-28 23:21 UTC_
+_Last updated: 2026-11-29 05:38 UTC_
 
 ---
 
@@ -415,11 +415,11 @@ _Last updated: 2026-11-28 23:21 UTC_
 
 | Commit | Message | Author |
 |---|---|---|
+| [`feb74af`](https://github.com/Moeabdelaziz007/aix-agent-skills/commit/feb74af) | 📊 auto-update live ecosystem dashboard [skip ci] | iqra-dashboard-bot |
 | [`c7b6b05`](https://github.com/Moeabdelaziz007/aix-agent-skills/commit/c7b6b05) | 📊 auto-update live ecosystem dashboard [skip ci] | iqra-dashboard-bot |
 | [`fe34df3`](https://github.com/Moeabdelaziz007/aix-agent-skills/commit/fe34df3) | 📊 auto-update live ecosystem dashboard [skip ci] | iqra-dashboard-bot |
 | [`4535b5f`](https://github.com/Moeabdelaziz007/aix-agent-skills/commit/4535b5f) | 📊 auto-update live ecosystem dashboard [skip ci] | iqra-dashboard-bot |
 | [`d8966f9`](https://github.com/Moeabdelaziz007/aix-agent-skills/commit/d8966f9) | 📊 auto-update live ecosystem dashboard [skip ci] | iqra-dashboard-bot |
-| [`8788cb4`](https://github.com/Moeabdelaziz007/aix-agent-skills/commit/8788cb4) | 📊 auto-update live ecosystem dashboard [skip ci] | iqra-dashboard-bot |
 
 ---
 
